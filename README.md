@@ -180,6 +180,24 @@ query {
 
 ---
 
+## 📚 Key Learnings
+
+- Built an event-driven microservices architecture.
+- Implemented asynchronous communication using Apache Kafka.
+- Integrated Redis for high-speed caching.
+- Indexed and searched data using Elasticsearch.
+- Built a GraphQL API Gateway to aggregate data.
+- Containerized the complete application using Docker Compose.
+- Learned inter-service communication and distributed system fundamentals.
+
+## 🚀 Future Improvements
+
+- Implement JWT-based authentication and role-based authorization.
+- Add payment integration and complete order lifecycle management.
+- Deploy the application using Kubernetes with a CI/CD pipeline.
+- Integrate monitoring and centralized logging using Prometheus, Grafana, and the ELK Stack.
+- Improve search with advanced Elasticsearch features such as filtering, pagination, and autocomplete.
+
 ## 👨‍💻 Author
 
 **Shrestha Sharma**
